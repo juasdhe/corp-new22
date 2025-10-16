@@ -263,7 +263,7 @@ export default function Catalog() {
         setSearchParams={setSearchParams}
       />
 
-      <div className="container mx-auto px-4 py-10 lg:py-12">
+      <div id="products" className="container mx-auto px-4 py-10 lg:py-12">
         <div className="grid gap-8 lg:grid-cols-12">
           <CatalogFilterDesktop
             query={query}
