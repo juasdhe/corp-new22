@@ -26,7 +26,11 @@ export default function Faq() {
       <PageBanner
         title="FAQ"
         description="Answers to the most common questions about delivery, installation and certifications."
-        breadcrumbs={[{ label: "Home", href: "/" }, { label: "Resources", href: "/resources" }, { label: "FAQ" }]}
+        breadcrumbs={[
+          { label: "Home", href: "/" },
+          { label: "Resources", href: "/resources" },
+          { label: "FAQ" },
+        ]}
       />
       <div className="container mx-auto px-4 py-12">
         <Accordion type="multiple" className="mx-auto max-w-3xl space-y-4">
@@ -42,7 +46,7 @@ export default function Faq() {
                     {it.q}
                   </span>
                   <span className="mt-1 block text-sm font-normal text-slate-600">
-                    Q&A • Esco Biosafety Institute
+                    Q&A • Cell Culture Institute
                   </span>
                 </div>
                 <span className="relative mt-1 flex h-6 w-6 items-center justify-center">

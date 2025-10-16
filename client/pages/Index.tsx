@@ -9,7 +9,7 @@ import {
   BadgeCheck,
 } from "lucide-react";
 import React, { useEffect, useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import FAQWidget from "@/components/widgets/FAQWidget";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -22,6 +22,23 @@ import FeaturedProductsWidget from "@/components/widgets/FeaturedProductsWidget"
 import KnowledgeHubWidget from "@/components/widgets/KnowledgeHubWidget";
 
 export default function Index() {
+  const location = useLocation();
+
+  useEffect(() => {
+    const hash = location.hash.slice(1);
+    if (hash) {
+      const element = document.getElementById(hash);
+      if (element) {
+        setTimeout(() => {
+          const headerHeight = 64;
+          const elementPosition =
+            element.getBoundingClientRect().top + window.scrollY - headerHeight;
+          window.scrollTo({ top: elementPosition, behavior: "smooth" });
+        }, 0);
+      }
+    }
+  }, [location.hash]);
+
   return (
     <div id="top" className="text-slate-900 bg-white">
       {/* Hero with accent background */}
@@ -49,34 +66,35 @@ export default function Index() {
                 Guidance • Resources
               </span>*/}
               <h1 className="mt-5 text-3xl md:text-5xl font-bold leading-tight">
-                Welcome to Esco Biosafety Institute!
+                Welcome to Esco Cell Culture Institute
               </h1>
-              <p className="mt-4 text-white text-base md:text-lg max-w-xl">
-                Biosafety in any laboratory is crucial. The Esco Biosafety
-                Institute was established to be your partner in achieving it.
-                Our institute provides:
+              <p className="mt-4 text-white text-base md:text-lg max-w-2xl">
+                Your comprehensive partner in cell culture innovation! We
+                provide essential tools and technologies to power your research.
+                We are also dedicated to fostering your expertise through
+                training and our extensive resource and knowledge hub.
               </p>
 
               <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 max-w-4xl mx-auto">
                 {[
                   {
-                    label: "Training & seminars",
-                    icon: GraduationCap,
+                    label: "Advanced Tools & Technologies",
+                    icon: Microscope,
                     bg: "bg-sky-600",
                   },
                   {
-                    label: "Regulatory guidance",
-                    icon: ShieldCheck,
+                    label: "Expert Training Programs",
+                    icon: GraduationCap,
                     bg: "bg-teal-600",
                   },
                   {
-                    label: "Practical resources",
-                    icon: Microscope,
+                    label: "Knowledge Hub & Resources",
+                    icon: HeartPulse,
                     bg: "bg-indigo-600",
                   },
                   {
-                    label: "Certification support",
-                    icon: BadgeCheck,
+                    label: "Comprehensive Support",
+                    icon: ShieldCheck,
                     bg: "bg-emerald-600",
                   },
                 ].map(({ label, icon: Icon, bg }) => (
@@ -100,24 +118,25 @@ export default function Index() {
               </div>
 
               <p className="mt-3 text-white text-base md:text-lg max-w-2xl">
-                Whether you're looking to get certified, get information on
-                biosafety products, need to be updated on industry trends, or
-                want to test your knowledge, our institute is your central hub
-                for building expertise and confidence in biosafety protocols.
+                This commitment ensures you can not only access the best tools
+                but also master their use at the forefront of cell culture
+                methodologies. From precise pipetting to complex harvesting, we
+                provide the technology, training, and knowledge to cultivate
+                your success.
               </p>
 
               <div className="mt-6 flex flex-col sm:flex-row gap-3">
                 <Link
-                  to="/contact"
+                  to="/#featured-products"
                   className="inline-flex items-center justify-center rounded-lg bg-white text-[hsl(var(--brand-end))] px-5 py-3 font-semibold shadow hover:shadow-md transition"
                 >
-                  Get certified
+                  Featured Products
                 </Link>
                 <Link
-                  to="/news"
+                  to="/resources"
                   className="inline-flex items-center justify-center rounded-lg border border-white/60 text-white px-5 py-3 font-semibold hover:bg-white/10 transition"
                 >
-                  Explore resources
+                  Learn & explore
                 </Link>
               </div>
             </div>
@@ -147,22 +166,167 @@ export default function Index() {
       <section className="container mx-auto px-4 mt-20">
         <div className="grid md:grid-cols-3 gap-6">
           <BenefitCard
-            title="Industry expertise"
-            descr="10+ years supplying public and private healthcare"
+            title="Cutting-edge Technology"
+            descr="Access the latest tools and equipment designed for cell culture research and innovation"
           />
           <BenefitCard
-            title="Official supply"
-            descr="We work only with certified manufacturers"
+            title="Expert Training & Guidance"
+            descr="Learn from industry specialists through comprehensive training programs and resources"
           />
           <BenefitCard
-            title="Nationwide service"
-            descr="Own service team and responsive support"
+            title="Complete Support Ecosystem"
+            descr="From pipetting to harvesting, we support your entire cell culture workflow"
           />
         </div>
       </section>
 
+      {/* Product Lines for Cell Culture */}
+      <section className="relative py-16 md:py-24 mt-20">
+        <div className="container mx-auto px-4">
+          <div className="max-w-4xl mx-auto">
+            <div className="text-center mb-12">
+              <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">
+                Product Lines for Cell Culture
+              </h2>
+              <div className="w-16 h-1 bg-gradient-to-r from-[#003a68] via-[#0096d6] to-[#003a68] mx-auto"></div>
+            </div>
+
+            <div className="prose prose-sm md:prose-base max-w-none text-slate-700 space-y-6">
+              <p className="text-base md:text-lg leading-relaxed">
+                Cell culture lies at the heart of modern life science research.
+                To support this, Esco provides comprehensive and high-quality
+                equipment. Esco's extensive product lines are designed to cover
+                every stage of the cell culture workflow, from initial
+                preparation to final harvest.
+              </p>
+
+              <div className="grid md:grid-cols-2 gap-8 my-10">
+                <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-lg hover:shadow-xl transition-shadow">
+                  <div className="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-[#0096d6]/10 mb-4">
+                    <svg
+                      className="w-6 h-6 text-[#0096d6]"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        strokeWidth={2}
+                        d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"
+                      />
+                    </svg>
+                  </div>
+                  <h3 className="text-lg font-semibold text-slate-900 mb-3">
+                    Essential Instruments
+                  </h3>
+                  <p className="text-sm text-slate-600 leading-relaxed">
+                    Biosafety cabinets, CO2 incubators, laminar flow cabinets,
+                    and centrifuges for creating and maintaining a sterile
+                    environment.
+                  </p>
+                </div>
+
+                <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-lg hover:shadow-xl transition-shadow">
+                  <div className="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-[#0096d6]/10 mb-4">
+                    <svg
+                      className="w-6 h-6 text-[#0096d6]"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        strokeWidth={2}
+                        d="M13 10V3L4 14h7v7l9-11h-7z"
+                      />
+                    </svg>
+                  </div>
+                  <h3 className="text-lg font-semibold text-slate-900 mb-3">
+                    Precision Tools
+                  </h3>
+                  <p className="text-sm text-slate-600 leading-relaxed">
+                    Pipettes, bioreactors, and advanced cell culture monitoring
+                    systems for precise control and optimal results.
+                  </p>
+                </div>
+
+                <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-lg hover:shadow-xl transition-shadow">
+                  <div className="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-[#0096d6]/10 mb-4">
+                    <svg
+                      className="w-6 h-6 text-[#0096d6]"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        strokeWidth={2}
+                        d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+                      />
+                    </svg>
+                  </div>
+                  <h3 className="text-lg font-semibold text-slate-900 mb-3">
+                    Storage & Preservation
+                  </h3>
+                  <p className="text-sm text-slate-600 leading-relaxed">
+                    Ultra-low temperature freezers and liquid nitrogen
+                    containers to ensure the integrity and longevity of your
+                    cultures.
+                  </p>
+                </div>
+
+                <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-lg hover:shadow-xl transition-shadow">
+                  <div className="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-[#0096d6]/10 mb-4">
+                    <svg
+                      className="w-6 h-6 text-[#0096d6]"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        strokeWidth={2}
+                        d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z"
+                      />
+                    </svg>
+                  </div>
+                  <h3 className="text-lg font-semibold text-slate-900 mb-3">
+                    Media & Consumables
+                  </h3>
+                  <p className="text-sm text-slate-600 leading-relaxed">
+                    High-grade cell culture media and complete cell harvesting
+                    systems for efficient workflow completion.
+                  </p>
+                </div>
+              </div>
+
+              <div className="bg-gradient-to-r from-[#003a68] to-[#0096d6] rounded-2xl p-8 text-white">
+                <p className="text-base leading-relaxed">
+                  By integrating precision engineering with unwavering
+                  reliability, our product lines are designed to empower your
+                  research, improve reproducibility, and accelerate discovery in
+                  your laboratory.
+                </p>
+                <div className="mt-6">
+                  <Link
+                    to="/products"
+                    className="inline-flex items-center justify-center rounded-lg bg-white text-[#003a68] px-6 py-3 font-semibold shadow hover:shadow-md transition"
+                  >
+                    Browse Catalog
+                  </Link>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Products preview */}
-      <section className="container mx-auto px-4 mt-20">
+      <section id="featured-products" className="container mx-auto px-4 mt-20">
         <div className="flex items-end justify-between gap-4">
           <h2 className="text-2xl md:text-3xl font-bold">Featured Products</h2>
           <Link

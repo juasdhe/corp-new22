@@ -156,7 +156,7 @@ export default function Catalog() {
     <div className="bg-white text-slate-900">
       <PageBanner
         title="Products"
-        description="Explore certified biosafety and laboratory equipment. Search and filter by categories or special tags."
+        description="Discover our complete range of cell culture solutions: Essential Instruments (biosafety cabinets, incubators, centrifuges), Precision Tools (pipettes, bioreactors, monitoring systems), Storage & Preservation (freezers, liquid nitrogen), and Media & Consumables."
         breadcrumbs={[{ label: "Home", href: "/" }, { label: "Products" }]}
       />
 
@@ -182,7 +182,7 @@ export default function Catalog() {
         setSearchParams={setSearchParams}
       />
 
-      <div className="container mx-auto px-4 py-10 lg:py-12">
+      <div id="products" className="container mx-auto px-4 py-10 lg:py-12">
         <div className="grid gap-8 lg:grid-cols-12">
           <CatalogFilterDesktop
             query={query}
