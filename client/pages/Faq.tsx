@@ -42,7 +42,7 @@ export default function Faq() {
                     {it.q}
                   </span>
                   <span className="mt-1 block text-sm font-normal text-slate-600">
-                    Q&A • Esco Biosafety Institute
+                    Q&A • Cell Culture Institute
                   </span>
                 </div>
                 <span className="relative mt-1 flex h-6 w-6 items-center justify-center">

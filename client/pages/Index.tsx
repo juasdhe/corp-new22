@@ -49,10 +49,10 @@ export default function Index() {
                 Guidance • Resources
               </span>*/}
               <h1 className="mt-5 text-3xl md:text-5xl font-bold leading-tight">
-                Welcome to Esco Biosafety Institute!
+                Welcome to Cell Culture Institute!
               </h1>
               <p className="mt-4 text-white text-base md:text-lg max-w-xl">
-                Biosafety in any laboratory is crucial. The Esco Biosafety
+                Biosafety in any laboratory is crucial. The Cell Culture
                 Institute was established to be your partner in achieving it.
                 Our institute provides:
               </p>

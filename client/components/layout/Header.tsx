@@ -119,7 +119,7 @@ export default function Header() {
                     : "text-white",
                 )}
               >
-                Esco Biosafety Institute
+                Cell Culture Institute
               </span>
             </Link>
 

@@ -11,7 +11,7 @@ export default function Footer() {
             <span className="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-white/20 text-white font-bold">
               E
             </span>
-            <span className="font-semibold">Esco Biosafety Institute</span>
+            <span className="font-semibold">Cell Culture Institute</span>
           </div>
           <p className="text-sm leading-relaxed text-white/90">
             Your trusted hub for biosafety training, regulatory guidance and
@@ -129,7 +129,7 @@ export default function Footer() {
       </div>
       <div className="border-t border-white/20">
         <div className="container mx-auto px-4 py-4 flex items-center justify-start text-sm text-white/90 text-left">
-          <p>© 2025 Esco Biosafety Institute. All rights reserved</p>
+          <p>© 2025 Cell Culture Institute. All rights reserved</p>
         </div>
       </div>
     </footer>
