@@ -49,34 +49,32 @@ export default function Index() {
                 Guidance • Resources
               </span>*/}
               <h1 className="mt-5 text-3xl md:text-5xl font-bold leading-tight">
-                Welcome to Cell Culture Institute!
+                Welcome to Esco Cell Culture Institute
               </h1>
-              <p className="mt-4 text-white text-base md:text-lg max-w-xl">
-                Biosafety in any laboratory is crucial. The Cell Culture
-                Institute was established to be your partner in achieving it.
-                Our institute provides:
+              <p className="mt-4 text-white text-base md:text-lg max-w-2xl">
+                Your comprehensive partner in cell culture innovation! We provide essential tools and technologies to power your research. We are also dedicated to fostering your expertise through training and our extensive resource and knowledge hub.
               </p>
 
               <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 max-w-4xl mx-auto">
                 {[
                   {
-                    label: "Training & seminars",
-                    icon: GraduationCap,
+                    label: "Advanced Tools & Technologies",
+                    icon: Microscope,
                     bg: "bg-sky-600",
                   },
                   {
-                    label: "Regulatory guidance",
-                    icon: ShieldCheck,
+                    label: "Expert Training Programs",
+                    icon: GraduationCap,
                     bg: "bg-teal-600",
                   },
                   {
-                    label: "Practical resources",
-                    icon: Microscope,
+                    label: "Knowledge Hub & Resources",
+                    icon: HeartPulse,
                     bg: "bg-indigo-600",
                   },
                   {
-                    label: "Certification support",
-                    icon: BadgeCheck,
+                    label: "Comprehensive Support",
+                    icon: ShieldCheck,
                     bg: "bg-emerald-600",
                   },
                 ].map(({ label, icon: Icon, bg }) => (
@@ -100,24 +98,21 @@ export default function Index() {
               </div>
 
               <p className="mt-3 text-white text-base md:text-lg max-w-2xl">
-                Whether you're looking to get certified, get information on
-                biosafety products, need to be updated on industry trends, or
-                want to test your knowledge, our institute is your central hub
-                for building expertise and confidence in biosafety protocols.
+                This commitment ensures you can not only access the best tools but also master their use at the forefront of cell culture methodologies. From precise pipetting to complex harvesting, we provide the technology, training, and knowledge to cultivate your success.
               </p>
 
               <div className="mt-6 flex flex-col sm:flex-row gap-3">
                 <Link
-                  to="/contact"
+                  to="/products"
                   className="inline-flex items-center justify-center rounded-lg bg-white text-[hsl(var(--brand-end))] px-5 py-3 font-semibold shadow hover:shadow-md transition"
                 >
-                  Get certified
+                  Browse our tools
                 </Link>
                 <Link
                   to="/news"
                   className="inline-flex items-center justify-center rounded-lg border border-white/60 text-white px-5 py-3 font-semibold hover:bg-white/10 transition"
                 >
-                  Explore resources
+                  Learn & explore
                 </Link>
               </div>
             </div>
