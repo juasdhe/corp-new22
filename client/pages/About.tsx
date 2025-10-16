@@ -30,7 +30,7 @@ export default function About() {
             </p>
             <p className="max-w-prose text-base text-slate-700 md:text-lg">
               A cornerstone of fulfilling this mission was the founding of the
-              Cell Culture Institute. The Institute was created to push
+              Esco Cell Culture Institute. The Institute was established to advance our core vision of building a stronger, more collaborative global research ecosystem. Moving beyond manufacturing hardware, it serves as a foundational pillar for scientific advancement and education. By providing expert training, certification, and a comprehensive knowledge hub, the Institute empowers researchers worldwide. Let's
               forward Esco’s core mission of building a global life sciences
               ecosystem. Beyond being a manufacturing hardware, it purposes to
               be a foundational pillar for education and standards.
