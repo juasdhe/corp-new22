@@ -230,6 +230,11 @@ export default function Catalog() {
                 <p className="text-base leading-relaxed">
                   By integrating precision engineering with unwavering reliability, our product lines are designed to empower your research, improve reproducibility, and accelerate discovery in your laboratory.
                 </p>
+                <div className="mt-6">
+                  <a href="#products" className="inline-flex items-center justify-center rounded-lg bg-white text-[#003a68] px-6 py-3 font-semibold shadow hover:shadow-md transition">
+                    Browse Catalog
+                  </a>
+                </div>
               </div>
             </div>
           </div>
