@@ -109,7 +109,7 @@ export default function Header() {
           <div className="flex h-16 items-center justify-between md:grid md:grid-cols-[auto_1fr_auto]">
             <Link to="/" className="flex select-none items-center gap-2">
               <span className="inline-flex h-9 w-9 items-center justify-center rounded-lg bg-gradient-to-br from-[hsl(var(--brand-start))] to-[hsl(var(--brand-end))] font-bold text-white">
-                E
+                C
               </span>
               <span
                 className={cn(

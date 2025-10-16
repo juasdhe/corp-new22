@@ -9,7 +9,7 @@ export default function Footer() {
         <div>
           <div className="flex items-center gap-2 mb-4">
             <span className="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-white/20 text-white font-bold">
-              E
+              C
             </span>
             <span className="font-semibold">Cell Culture Institute</span>
           </div>
