@@ -156,7 +156,7 @@ export default function Catalog() {
     <div className="bg-white text-slate-900">
       <PageBanner
         title="Products"
-        description="Explore our comprehensive cell culture solutions and laboratory equipment."
+        description="Discover our complete range of cell culture solutions: Essential Instruments (biosafety cabinets, incubators, centrifuges), Precision Tools (pipettes, bioreactors, monitoring systems), Storage & Preservation (freezers, liquid nitrogen), and Media & Consumables."
         breadcrumbs={[{ label: "Home", href: "/" }, { label: "Products" }]}
       />
 
