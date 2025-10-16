@@ -26,12 +26,7 @@ export default function About() {
               Cell Culture Institute
             </h1>
             <p className="max-w-prose text-base text-slate-700 md:text-lg">
-              Esco is a global life sciences company that started in 1978 as a
-              cleanroom technology specialist. It has since progressed into a
-              key player that leverages its Singapore headquarters as a
-              strategic hub to connect Eastern and Western markets. The company
-              is a market leader in biological safety cabinets and maintains a
-              significant worldwide presence.
+              Esco is a leading provider of cell culture solutions, established as a manufacturer of precision laboratory equipment. It has since evolved into a pivotal force, utilizing its strategic position to serve the global life sciences community by connecting researchers with the highest quality technologies. The company is a recognized leader in core cell culture instruments—including CO2 incubators, bioreactors, and biosafety cabinets—and supports a significant international network of laboratories.
             </p>
             <p className="max-w-prose text-base text-slate-700 md:text-lg">
               A key initiative in fulfilling its vision was the creation of the
