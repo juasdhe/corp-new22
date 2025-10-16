@@ -23,7 +23,7 @@ export default function About() {
         <div className="relative grid items-center gap-12 lg:grid-cols-2">
           <div className="relative space-y-5 lg:max-w-xl">
             <h1 className="text-3xl font-bold leading-tight text-slate-900 md:text-5xl">
-              Cell Culture Institute
+              Esco Cell Culture Institute
             </h1>
             <p className="max-w-prose text-base text-slate-700 md:text-lg">
               Esco is a leading provider of cell culture solutions, established as a manufacturer of precision laboratory equipment. It has since evolved into a pivotal force, utilizing its strategic position to serve the global life sciences community by connecting researchers with the highest quality technologies. The company is a recognized leader in core cell culture instruments—including CO2 incubators, bioreactors, and biosafety cabinets—and supports a significant international network of laboratories.
