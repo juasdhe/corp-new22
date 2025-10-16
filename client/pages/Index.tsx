@@ -9,7 +9,7 @@ import {
   BadgeCheck,
 } from "lucide-react";
 import React, { useEffect, useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import FAQWidget from "@/components/widgets/FAQWidget";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -22,6 +22,20 @@ import FeaturedProductsWidget from "@/components/widgets/FeaturedProductsWidget"
 import KnowledgeHubWidget from "@/components/widgets/KnowledgeHubWidget";
 
 export default function Index() {
+  const location = useLocation();
+
+  useEffect(() => {
+    const hash = location.hash.slice(1);
+    if (hash) {
+      const element = document.getElementById(hash);
+      if (element) {
+        setTimeout(() => {
+          element.scrollIntoView({ behavior: "smooth" });
+        }, 0);
+      }
+    }
+  }, [location.hash]);
+
   return (
     <div id="top" className="text-slate-900 bg-white">
       {/* Hero with accent background */}
