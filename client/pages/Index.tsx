@@ -103,10 +103,10 @@ export default function Index() {
 
               <div className="mt-6 flex flex-col sm:flex-row gap-3">
                 <Link
-                  to="/products"
+                  to="/#featured-products"
                   className="inline-flex items-center justify-center rounded-lg bg-white text-[hsl(var(--brand-end))] px-5 py-3 font-semibold shadow hover:shadow-md transition"
                 >
-                  Browse our tools
+                  Browse our products
                 </Link>
                 <Link
                   to="/resources"
@@ -157,7 +157,7 @@ export default function Index() {
       </section>
 
       {/* Products preview */}
-      <section className="container mx-auto px-4 mt-20">
+      <section id="featured-products" className="container mx-auto px-4 mt-20">
         <div className="flex items-end justify-between gap-4">
           <h2 className="text-2xl md:text-3xl font-bold">Featured Products</h2>
           <Link
