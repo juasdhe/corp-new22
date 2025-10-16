@@ -7,7 +7,7 @@ export default function About() {
     <div className="bg-white text-slate-900">
       <PageBanner
         title="About Us"
-        description="Discover Esco Biosafety Institute and our mission to advance biosafety education and standards."
+        description="Discover Cell Culture Institute and our mission to advance biosafety education and standards."
         breadcrumbs={[{ label: "Home", href: "/" }, { label: "About Us" }]}
       />
       {/* Hero */}
@@ -23,7 +23,7 @@ export default function About() {
         <div className="relative grid items-center gap-12 lg:grid-cols-2">
           <div className="relative space-y-5 lg:max-w-xl">
             <h1 className="text-3xl font-bold leading-tight text-slate-900 md:text-5xl">
-              Esco Biosafety Institute
+              Cell Culture Institute
             </h1>
             <p className="max-w-prose text-base text-slate-700 md:text-lg">
               Esco is a global life sciences company that started in 1978 as a
@@ -35,7 +35,7 @@ export default function About() {
             </p>
             <p className="max-w-prose text-base text-slate-700 md:text-lg">
               A key initiative in fulfilling its vision was the creation of the
-              Esco Biosafety Institute. The Institute was created to push
+              Cell Culture Institute. The Institute was created to push
               forward Esco’s core mission of building a global life sciences
               ecosystem. Beyond being a manufacturing hardware, it purposes to
               be a foundational pillar for education and standards.
@@ -104,7 +104,7 @@ export default function About() {
                     <span className="h-2 w-2 rounded-full bg-[#003a68]" />
                   </span>
                   <span className="font-semibold">
-                    Esco Biosafety Institute:
+                    Cell Culture Institute:
                   </span>{" "}
                   Established to advance education, standards, and
                   certification.
