@@ -142,16 +142,16 @@ export default function Index() {
       <section className="container mx-auto px-4 mt-20">
         <div className="grid md:grid-cols-3 gap-6">
           <BenefitCard
-            title="Industry expertise"
-            descr="10+ years supplying public and private healthcare"
+            title="Cutting-edge Technology"
+            descr="Access the latest tools and equipment designed for cell culture research and innovation"
           />
           <BenefitCard
-            title="Official supply"
-            descr="We work only with certified manufacturers"
+            title="Expert Training & Guidance"
+            descr="Learn from industry specialists through comprehensive training programs and resources"
           />
           <BenefitCard
-            title="Nationwide service"
-            descr="Own service team and responsive support"
+            title="Complete Support Ecosystem"
+            descr="From pipetting to harvesting, we support your entire cell culture workflow"
           />
         </div>
       </section>
