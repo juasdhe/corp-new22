@@ -29,7 +29,7 @@ export default function About() {
               Esco is a leading provider of cell culture solutions, established as a manufacturer of precision laboratory equipment. It has since evolved into a pivotal force, utilizing its strategic position to serve the global life sciences community by connecting researchers with the highest quality technologies. The company is a recognized leader in core cell culture instruments—including CO2 incubators, bioreactors, and biosafety cabinets—and supports a significant international network of laboratories.
             </p>
             <p className="max-w-prose text-base text-slate-700 md:text-lg">
-              A key initiative in fulfilling its vision was the creation of the
+              A cornerstone of fulfilling this mission was the founding of the
               Cell Culture Institute. The Institute was created to push
               forward Esco’s core mission of building a global life sciences
               ecosystem. Beyond being a manufacturing hardware, it purposes to
