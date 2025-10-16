@@ -30,7 +30,9 @@ export default function Index() {
       const element = document.getElementById(hash);
       if (element) {
         setTimeout(() => {
-          element.scrollIntoView({ behavior: "smooth" });
+          const headerHeight = 64;
+          const elementPosition = element.getBoundingClientRect().top + window.scrollY - headerHeight;
+          window.scrollTo({ top: elementPosition, behavior: "smooth" });
         }, 0);
       }
     }
