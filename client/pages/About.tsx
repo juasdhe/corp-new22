@@ -7,7 +7,7 @@ export default function About() {
     <div className="bg-white text-slate-900">
       <PageBanner
         title="About Us"
-        description="Discover Cell Culture Institute and our mission to advance biosafety education and standards."
+        description="Discover Esco Cell Culture Institute and our mission to advance cell culture excellence globally."
         breadcrumbs={[{ label: "Home", href: "/" }, { label: "About Us" }]}
       />
       {/* Hero */}
@@ -62,7 +62,7 @@ export default function About() {
                 aria-hidden
               />
               <h3 className="text-xl font-semibold text-slate-900">
-                Our Journey
+                Core Competencies
               </h3>
               <ul className="mt-6 space-y-5">
                 <li className="relative pl-10 text-sm leading-relaxed text-slate-700">
@@ -72,8 +72,7 @@ export default function About() {
                   >
                     <span className="h-2 w-2 rounded-full bg-[#003a68]" />
                   </span>
-                  <span className="font-semibold">1978:</span> Founded as a
-                  cleanroom technology specialist.
+                  <span className="font-semibold">CO2 Incubators:</span> Precision environmental control for optimal cell culture conditions.
                 </li>
                 <li className="relative pl-10 text-sm leading-relaxed text-slate-700">
                   <span
@@ -82,9 +81,7 @@ export default function About() {
                   >
                     <span className="h-2 w-2 rounded-full bg-[#003a68]" />
                   </span>
-                  <span className="font-semibold">1980s–2000s:</span> Expanded
-                  globally; became a market leader in biological safety
-                  cabinets.
+                  <span className="font-semibold">Bioreactors:</span> Advanced systems for scalable cell culture and bioprocessing.
                 </li>
                 <li className="relative pl-10 text-sm leading-relaxed text-slate-700">
                   <span
@@ -93,8 +90,7 @@ export default function About() {
                   >
                     <span className="h-2 w-2 rounded-full bg-[#003a68]" />
                   </span>
-                  <span className="font-semibold">Today:</span> A global company
-                  connecting East and West from Singapore HQ.
+                  <span className="font-semibold">Biosafety Cabinets:</span> Industry-leading safety solutions for sensitive research and handling.
                 </li>
                 <li className="relative pl-10 text-sm leading-relaxed text-slate-700">
                   <span
@@ -103,11 +99,7 @@ export default function About() {
                   >
                     <span className="h-2 w-2 rounded-full bg-[#003a68]" />
                   </span>
-                  <span className="font-semibold">
-                    Cell Culture Institute:
-                  </span>{" "}
-                  Established to advance education, standards, and
-                  certification.
+                  <span className="font-semibold">Global Support Network:</span> Expert assistance across more than 100 countries.
                 </li>
               </ul>
             </div>
@@ -123,16 +115,16 @@ export default function About() {
         />
         <div className="relative grid gap-6 md:grid-cols-3">
           <MissionCard
-            title="Cultivate a Global Culture of Biosafety"
-            descr="Educate and certify professionals worldwide, ensuring the highest standards of safety, quality, and compliance in laboratories."
+            title="Cultivate a Global Culture of Excellence"
+            descr="Educate and certify scientists worldwide, ensuring the highest standards of cell culture practice, reproducibility, and experimental integrity."
           />
           <MissionCard
-            title="Bridge the Knowledge Gap"
-            descr="Serve as a central hub for best practices, regulatory updates, and practical skills, leveraging 40+ years of industry experience."
+            title="Bridge the Knowledge and Skill Gap"
+            descr="Act as a central resource for advanced protocols, troubleshooting, and practical skills development, leveraging our deep industry expertise."
           />
           <MissionCard
-            title="Empower the Scientific Community"
-            descr="Protect researchers, patients, and the environment by enabling effective use of safety equipment and responsible handling of biological materials."
+            title="Empower the Next Generation of Discovery"
+            descr="Accelerate scientific breakthroughs by empowering researchers with the mastery to utilize advanced equipment effectively and harness the full potential of their cell-based models."
           />
         </div>
       </section>
@@ -146,12 +138,10 @@ export default function About() {
           />
           <div className="relative z-10 max-w-2xl space-y-3">
             <h3 className="text-2xl font-bold text-white md:text-3xl">
-              Partner with us
+              Join the Cell Culture Revolution
             </h3>
             <p className="text-white/90">
-              Looking to upskill your team, certify your lab, or align with
-              global standards? Our experts can help tailor training and
-              resources to your needs.
+              Whether you're looking to optimize your cell culture workflows, develop expertise, or access cutting-edge technologies, our comprehensive ecosystem of tools and knowledge is designed to accelerate your research and drive scientific discovery.
             </p>
           </div>
           <div className="relative z-10 mt-6 flex flex-wrap gap-3 md:mt-0">
