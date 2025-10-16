@@ -109,7 +109,7 @@ export default function Index() {
                   Browse our tools
                 </Link>
                 <Link
-                  to="/news"
+                  to="/resources"
                   className="inline-flex items-center justify-center rounded-lg border border-white/60 text-white px-5 py-3 font-semibold hover:bg-white/10 transition"
                 >
                   Learn & explore
