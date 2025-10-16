@@ -34,8 +34,8 @@ export default function Seminars() {
               non-commercial, safety-focused seminars worldwide. These sessions
               can be conveniently hosted on-site at your facility, based on
               scheduling availability. With our massive distribution network
-              spanning over 100 countries, a Cell Culture Institute specialist is
-              always within reach to provide expert guidance.
+              spanning over 100 countries, a Cell Culture Institute specialist
+              is always within reach to provide expert guidance.
             </p>
 
             <h3 className="mt-6 text-lg font-semibold">

@@ -26,10 +26,24 @@ export default function About() {
               Esco Cell Culture Institute
             </h1>
             <p className="max-w-prose text-base text-slate-700 md:text-lg">
-              Esco is a leading provider of cell culture solutions, established as a manufacturer of precision laboratory equipment. It has since evolved into a pivotal force, utilizing its strategic position to serve the global life sciences community by connecting researchers with the highest quality technologies. The company is a recognized leader in core cell culture instruments—including CO2 incubators, bioreactors, and biosafety cabinets—and supports a significant international network of laboratories.
+              Esco is a leading provider of cell culture solutions, established
+              as a manufacturer of precision laboratory equipment. It has since
+              evolved into a pivotal force, utilizing its strategic position to
+              serve the global life sciences community by connecting researchers
+              with the highest quality technologies. The company is a recognized
+              leader in core cell culture instruments—including CO2 incubators,
+              bioreactors, and biosafety cabinets—and supports a significant
+              international network of laboratories.
             </p>
             <p className="max-w-prose text-base text-slate-700 md:text-lg">
-              A cornerstone of fulfilling this mission was the founding of the Esco Cell Culture Institute. The Institute was established to advance our core vision of building a stronger, more collaborative global research ecosystem. Moving beyond manufacturing hardware, it serves as a foundational pillar for scientific advancement and education. By providing expert training, certification, and a comprehensive knowledge hub, the Institute empowers researchers worldwide.
+              A cornerstone of fulfilling this mission was the founding of the
+              Esco Cell Culture Institute. The Institute was established to
+              advance our core vision of building a stronger, more collaborative
+              global research ecosystem. Moving beyond manufacturing hardware,
+              it serves as a foundational pillar for scientific advancement and
+              education. By providing expert training, certification, and a
+              comprehensive knowledge hub, the Institute empowers researchers
+              worldwide.
             </p>
             <div className="flex flex-wrap gap-3 pt-2">
               <Link
@@ -63,7 +77,9 @@ export default function About() {
                   >
                     <span className="h-2 w-2 rounded-full bg-[#003a68]" />
                   </span>
-                  <span className="font-semibold">CO2 Incubators:</span> Precision environmental control for optimal cell culture conditions.
+                  <span className="font-semibold">CO2 Incubators:</span>{" "}
+                  Precision environmental control for optimal cell culture
+                  conditions.
                 </li>
                 <li className="relative pl-10 text-sm leading-relaxed text-slate-700">
                   <span
@@ -72,7 +88,8 @@ export default function About() {
                   >
                     <span className="h-2 w-2 rounded-full bg-[#003a68]" />
                   </span>
-                  <span className="font-semibold">Bioreactors:</span> Advanced systems for scalable cell culture and bioprocessing.
+                  <span className="font-semibold">Bioreactors:</span> Advanced
+                  systems for scalable cell culture and bioprocessing.
                 </li>
                 <li className="relative pl-10 text-sm leading-relaxed text-slate-700">
                   <span
@@ -81,7 +98,9 @@ export default function About() {
                   >
                     <span className="h-2 w-2 rounded-full bg-[#003a68]" />
                   </span>
-                  <span className="font-semibold">Biosafety Cabinets:</span> Industry-leading safety solutions for sensitive research and handling.
+                  <span className="font-semibold">Biosafety Cabinets:</span>{" "}
+                  Industry-leading safety solutions for sensitive research and
+                  handling.
                 </li>
                 <li className="relative pl-10 text-sm leading-relaxed text-slate-700">
                   <span
@@ -90,7 +109,8 @@ export default function About() {
                   >
                     <span className="h-2 w-2 rounded-full bg-[#003a68]" />
                   </span>
-                  <span className="font-semibold">Global Support Network:</span> Expert assistance across more than 100 countries.
+                  <span className="font-semibold">Global Support Network:</span>{" "}
+                  Expert assistance across more than 100 countries.
                 </li>
               </ul>
             </div>
@@ -132,7 +152,10 @@ export default function About() {
               Join the Cell Culture Revolution
             </h3>
             <p className="text-white/90">
-              Whether you're looking to optimize your cell culture workflows, develop expertise, or access cutting-edge technologies, our comprehensive ecosystem of tools and knowledge is designed to accelerate your research and drive scientific discovery.
+              Whether you're looking to optimize your cell culture workflows,
+              develop expertise, or access cutting-edge technologies, our
+              comprehensive ecosystem of tools and knowledge is designed to
+              accelerate your research and drive scientific discovery.
             </p>
           </div>
           <div className="relative z-10 mt-6 flex flex-wrap gap-3 md:mt-0">

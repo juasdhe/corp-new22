@@ -31,7 +31,8 @@ export default function Index() {
       if (element) {
         setTimeout(() => {
           const headerHeight = 64;
-          const elementPosition = element.getBoundingClientRect().top + window.scrollY - headerHeight;
+          const elementPosition =
+            element.getBoundingClientRect().top + window.scrollY - headerHeight;
           window.scrollTo({ top: elementPosition, behavior: "smooth" });
         }, 0);
       }
@@ -68,7 +69,10 @@ export default function Index() {
                 Welcome to Esco Cell Culture Institute
               </h1>
               <p className="mt-4 text-white text-base md:text-lg max-w-2xl">
-                Your comprehensive partner in cell culture innovation! We provide essential tools and technologies to power your research. We are also dedicated to fostering your expertise through training and our extensive resource and knowledge hub.
+                Your comprehensive partner in cell culture innovation! We
+                provide essential tools and technologies to power your research.
+                We are also dedicated to fostering your expertise through
+                training and our extensive resource and knowledge hub.
               </p>
 
               <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 max-w-4xl mx-auto">
@@ -114,7 +118,11 @@ export default function Index() {
               </div>
 
               <p className="mt-3 text-white text-base md:text-lg max-w-2xl">
-                This commitment ensures you can not only access the best tools but also master their use at the forefront of cell culture methodologies. From precise pipetting to complex harvesting, we provide the technology, training, and knowledge to cultivate your success.
+                This commitment ensures you can not only access the best tools
+                but also master their use at the forefront of cell culture
+                methodologies. From precise pipetting to complex harvesting, we
+                provide the technology, training, and knowledge to cultivate
+                your success.
               </p>
 
               <div className="mt-6 flex flex-col sm:flex-row gap-3">
@@ -185,62 +193,123 @@ export default function Index() {
 
             <div className="prose prose-sm md:prose-base max-w-none text-slate-700 space-y-6">
               <p className="text-base md:text-lg leading-relaxed">
-                Cell culture lies at the heart of modern life science research. To support this, Esco provides comprehensive and high-quality equipment. Esco's extensive product lines are designed to cover every stage of the cell culture workflow, from initial preparation to final harvest.
+                Cell culture lies at the heart of modern life science research.
+                To support this, Esco provides comprehensive and high-quality
+                equipment. Esco's extensive product lines are designed to cover
+                every stage of the cell culture workflow, from initial
+                preparation to final harvest.
               </p>
 
               <div className="grid md:grid-cols-2 gap-8 my-10">
                 <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-lg hover:shadow-xl transition-shadow">
                   <div className="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-[#0096d6]/10 mb-4">
-                    <svg className="w-6 h-6 text-[#0096d6]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
+                    <svg
+                      className="w-6 h-6 text-[#0096d6]"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        strokeWidth={2}
+                        d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"
+                      />
                     </svg>
                   </div>
-                  <h3 className="text-lg font-semibold text-slate-900 mb-3">Essential Instruments</h3>
+                  <h3 className="text-lg font-semibold text-slate-900 mb-3">
+                    Essential Instruments
+                  </h3>
                   <p className="text-sm text-slate-600 leading-relaxed">
-                    Biosafety cabinets, CO2 incubators, laminar flow cabinets, and centrifuges for creating and maintaining a sterile environment.
+                    Biosafety cabinets, CO2 incubators, laminar flow cabinets,
+                    and centrifuges for creating and maintaining a sterile
+                    environment.
                   </p>
                 </div>
 
                 <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-lg hover:shadow-xl transition-shadow">
                   <div className="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-[#0096d6]/10 mb-4">
-                    <svg className="w-6 h-6 text-[#0096d6]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z" />
+                    <svg
+                      className="w-6 h-6 text-[#0096d6]"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        strokeWidth={2}
+                        d="M13 10V3L4 14h7v7l9-11h-7z"
+                      />
                     </svg>
                   </div>
-                  <h3 className="text-lg font-semibold text-slate-900 mb-3">Precision Tools</h3>
+                  <h3 className="text-lg font-semibold text-slate-900 mb-3">
+                    Precision Tools
+                  </h3>
                   <p className="text-sm text-slate-600 leading-relaxed">
-                    Pipettes, bioreactors, and advanced cell culture monitoring systems for precise control and optimal results.
+                    Pipettes, bioreactors, and advanced cell culture monitoring
+                    systems for precise control and optimal results.
                   </p>
                 </div>
 
                 <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-lg hover:shadow-xl transition-shadow">
                   <div className="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-[#0096d6]/10 mb-4">
-                    <svg className="w-6 h-6 text-[#0096d6]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    <svg
+                      className="w-6 h-6 text-[#0096d6]"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        strokeWidth={2}
+                        d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+                      />
                     </svg>
                   </div>
-                  <h3 className="text-lg font-semibold text-slate-900 mb-3">Storage & Preservation</h3>
+                  <h3 className="text-lg font-semibold text-slate-900 mb-3">
+                    Storage & Preservation
+                  </h3>
                   <p className="text-sm text-slate-600 leading-relaxed">
-                    Ultra-low temperature freezers and liquid nitrogen containers to ensure the integrity and longevity of your cultures.
+                    Ultra-low temperature freezers and liquid nitrogen
+                    containers to ensure the integrity and longevity of your
+                    cultures.
                   </p>
                 </div>
 
                 <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-lg hover:shadow-xl transition-shadow">
                   <div className="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-[#0096d6]/10 mb-4">
-                    <svg className="w-6 h-6 text-[#0096d6]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                    <svg
+                      className="w-6 h-6 text-[#0096d6]"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        strokeWidth={2}
+                        d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z"
+                      />
                     </svg>
                   </div>
-                  <h3 className="text-lg font-semibold text-slate-900 mb-3">Media & Consumables</h3>
+                  <h3 className="text-lg font-semibold text-slate-900 mb-3">
+                    Media & Consumables
+                  </h3>
                   <p className="text-sm text-slate-600 leading-relaxed">
-                    High-grade cell culture media and complete cell harvesting systems for efficient workflow completion.
+                    High-grade cell culture media and complete cell harvesting
+                    systems for efficient workflow completion.
                   </p>
                 </div>
               </div>
 
               <div className="bg-gradient-to-r from-[#003a68] to-[#0096d6] rounded-2xl p-8 text-white">
                 <p className="text-base leading-relaxed">
-                  By integrating precision engineering with unwavering reliability, our product lines are designed to empower your research, improve reproducibility, and accelerate discovery in your laboratory.
+                  By integrating precision engineering with unwavering
+                  reliability, our product lines are designed to empower your
+                  research, improve reproducibility, and accelerate discovery in
+                  your laboratory.
                 </p>
                 <div className="mt-6">
                   <Link
