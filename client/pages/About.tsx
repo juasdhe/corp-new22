@@ -29,11 +29,7 @@ export default function About() {
               Esco is a leading provider of cell culture solutions, established as a manufacturer of precision laboratory equipment. It has since evolved into a pivotal force, utilizing its strategic position to serve the global life sciences community by connecting researchers with the highest quality technologies. The company is a recognized leader in core cell culture instruments—including CO2 incubators, bioreactors, and biosafety cabinets—and supports a significant international network of laboratories.
             </p>
             <p className="max-w-prose text-base text-slate-700 md:text-lg">
-              A cornerstone of fulfilling this mission was the founding of the
-              Esco Cell Culture Institute. The Institute was established to advance our core vision of building a stronger, more collaborative global research ecosystem. Moving beyond manufacturing hardware, it serves as a foundational pillar for scientific advancement and education. By providing expert training, certification, and a comprehensive knowledge hub, the Institute empowers researchers worldwide. Let's
-              forward Esco’s core mission of building a global life sciences
-              ecosystem. Beyond being a manufacturing hardware, it purposes to
-              be a foundational pillar for education and standards.
+              A cornerstone of fulfilling this mission was the founding of the Esco Cell Culture Institute. The Institute was established to advance our core vision of building a stronger, more collaborative global research ecosystem. Moving beyond manufacturing hardware, it serves as a foundational pillar for scientific advancement and education. By providing expert training, certification, and a comprehensive knowledge hub, the Institute empowers researchers worldwide.
             </p>
             <div className="flex flex-wrap gap-3 pt-2">
               <Link
@@ -43,7 +39,7 @@ export default function About() {
                 Contact us
               </Link>
               <Link
-                to="/news"
+                to="/resources"
                 className="inline-flex items-center justify-center rounded-lg border border-slate-300 px-5 py-3 font-semibold transition hover:-translate-y-0.5 hover:bg-slate-50"
               >
                 Explore resources
