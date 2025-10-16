@@ -122,7 +122,7 @@ export default function Index() {
                   to="/#featured-products"
                   className="inline-flex items-center justify-center rounded-lg bg-white text-[hsl(var(--brand-end))] px-5 py-3 font-semibold shadow hover:shadow-md transition"
                 >
-                  Browse our products
+                  Featured Products
                 </Link>
                 <Link
                   to="/resources"
