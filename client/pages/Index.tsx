@@ -173,7 +173,7 @@ export default function Index() {
       </section>
 
       {/* Product Lines for Cell Culture */}
-      <section className="relative bg-gradient-to-b from-white via-white to-slate-50 py-16 md:py-24 mt-20">
+      <section className="relative py-16 md:py-24 mt-20">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto">
             <div className="text-center mb-12">
